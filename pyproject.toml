@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arstable"
+version = "1.0.0"
+authors = [
+	{name="Ahsanur Rahman Sayem", email="ahsanurrahman10000@icloud.com"}
+]
+
+
+description = "A package that contain my interesting python module and Class."
+
+
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+        "Operating System :: OS Independent",]
+
+
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+dependencies = []
+        
+[project.urls]
+Homepage = "https://github.com/ahsanurrahman-sayem/arstable"
+ 
+Issues = "https://github.com/ahsanurrahman-sayem/arstable/issues"
