@@ -3,7 +3,7 @@ from dataclasses import is_dataclass, fields
 
 
 class ARSTable:
-	def __init__(self, table: str, model, db_path: str, unique_fields=None):
+    def __init__(self, table: str, model:dataclass , db_path: str, unique_fields=None):
 		if not is_dataclass(model):
 			raise TypeError("model must be a 'dataclass'.")
 
